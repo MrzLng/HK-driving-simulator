@@ -1,0 +1,20 @@
+{
+  "name": "hk-driving-sim",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Web-based 3D driving simulator over real Hong Kong Lands Department geodata (CesiumJS + Cesium 3D Tiles).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preprocess:collision": "node scripts/preprocess-collision-mesh.js"
+  },
+  "dependencies": {
+    "cesium": "^1.120.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "vite": "^5.4.0",
+    "vite-plugin-cesium": "^1.2.23"
+  }
+}
